@@ -1,4 +1,4 @@
-## # Basic Project Setup
+## Basic Project Setup
 The project is run using user-stories ( something that offers value to a user ). These are to be added into the 'Issues' page. Stories are marked with the 'Story' label. Each story is assigned into a 'Project board'.
 
 There are two main projects : the **macOS Application project**, and the **Windows OS Application project**. Generally features will be replicated on both types of applications/projects, but their implementation/codebase is significantly different to warrant having seperate 'boards'.
